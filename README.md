@@ -1,4 +1,4 @@
-# RHealth — Assistant Medical Intelligent (Phases 1 & 2)
+# RHealth — Assistant Medical Intelligent 
 
 **RHealth** est une application web interactive basée sur Streamlit servant d'assistant virtuel de santé générale à but éducatif. Elle combine l'intelligence du modèle de langage **Llama-3.1-8B-Instruct** (via HuggingFace) avec une architecture RAG (Retrieval-Augmented Generation) connectée en temps réel à **PubMed** et **OpenFDA**.
 
